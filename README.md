@@ -1,12 +1,12 @@
 # Page Wallpaper
 
-<img src="docs/qr-download.png" width="220" alt="QR code to download Page Wallpaper for Android">
+### [⬇ Download Page Wallpaper for Android](https://github.com/Dathaze20/Android-home-screen-widget/releases/latest)
 
-**Scan with your phone camera to get the latest version.**
-
-**Already on your phone?** [Download Page Wallpaper for Android](https://github.com/Dathaze20/Android-home-screen-widget/releases/latest)
+<sub>or [scan a QR code](#download) · [How it was built](CASE_STUDY.md) · [Setting it up](#setting-it-up)</sub>
 
 ⭐ **If Page Wallpaper is useful to you, please star this repo.** It helps other people find it. Want to support development? [Buy me a coffee](https://buymeacoffee.com/dathaze20j).
+
+📖 **Also by the developer:** [*Psychedelic Pioneers*](https://dathaze.gumroad.com/l/psychedelic-pioneers), an illustrated history book (PDF + EPUB).
 
 [![Build APK](https://github.com/Dathaze20/Android-home-screen-widget/actions/workflows/build-apk.yml/badge.svg)](https://github.com/Dathaze20/Android-home-screen-widget/actions/workflows/build-apk.yml)
 
@@ -49,6 +49,10 @@ still unverified are written up in the [case study](CASE_STUDY.md).
 ## Download
 
 **[⬇ Latest release](https://github.com/Dathaze20/Android-home-screen-widget/releases/latest)** — grab the APK on your phone and tap it.
+
+Or point your phone's camera at this:
+
+<img src="docs/qr-download.png" width="180" alt="QR code to download Page Wallpaper for Android">
 
 **One file, one app, one update channel.**
 
