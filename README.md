@@ -128,22 +128,11 @@ it, long-press for its options. Buttons underneath set the wallpaper, reapply ev
 open the photo picker and open the settings, and the menu at the top left holds the rest — page
 count, photo fit, crossfade, backup and restore, the diagnostics panel, and the update check.
 
-<!--
-SCREENSHOTS — four real photographs of the app running on a phone. Not mock-ups, not renders.
+<img src="docs/screenshots/01-setup.jpg" width="280" alt="The Page Wallpaper setup screen. Step 1, how many home screens do you have, with 5 selected. Step 2, choose a picture for each screen, 5 of 5 ready, and a Choose more button.">
 
-docs/SCREENSHOTS.md lists which four to take, what each one has to show, and what to check
-before publishing pictures of your own home screen. Once the files are in docs/screenshots/
-under the exact names below, delete the two comment markers around this block to publish it.
-
-Nothing below is linked while the files are absent, so the README never shows a broken image.
-
-| | |
-| --- | --- |
-| ![The page grid](docs/screenshots/01-page-grid.png) | ![Settings](docs/screenshots/02-settings.png) |
-| **Every home screen, as a tile.** Tap one to change it, long-press to clear it. | **The menu**, behind the button at the top left. |
-| ![Home screen page 1](docs/screenshots/03-home-page-1.png) | ![Home screen page 2](docs/screenshots/04-home-page-2.png) |
-| **Home screen, page 1.** | **Page 2 — a different wallpaper, same home screen.** |
--->
+**The setup screen**, which is the first thing the app shows: how many home screens you have, and
+a picture for each one. Taken on a Galaxy A17. Pictures of the grid itself are still to come —
+[docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) lists which ones and what each has to show.
 
 ---
 
